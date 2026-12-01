@@ -13,7 +13,7 @@ Browse our public research repositories by topic. Each link opens a filtered Git
 
 | Area | Focus |
 | --- | --- |
-| [Tabular learning](https://github.com/search?type=repositories&q=org%3ACORE-COgnitive-softwaRE-Labs%20is%3Apublic%20topic%3Atabular-learning) | Tabular data and [tabular foundation models](https://github.com/search?type=repositories&q=org%3ACORE-COgnitive-softwaRE-Labs%20is%3Apublic%20topic%3Atabular-foundation-models) |
+| [Tabular learning](https://github.com/search?type=repositories&q=org%3ACORE-COgnitive-softwaRE-Labs%20is%3Apublic%20topic%3Atabular-learning) | Tabular data and tabular foundation models |
 | [Perception and segmentation](https://github.com/search?type=repositories&q=org%3ACORE-COgnitive-softwaRE-Labs%20is%3Apublic%20topic%3Acomputer-vision) | Robust perception, including medical image segmentation |
 | [Cognitive robotics](https://github.com/search?type=repositories&q=org%3ACORE-COgnitive-softwaRE-Labs%20is%3Apublic%20topic%3Acognitive-robotics) | Learning, reasoning and acting in physical environments |
 | [Large language models](https://github.com/search?type=repositories&q=org%3ACORE-COgnitive-softwaRE-Labs%20is%3Apublic%20topic%3Alarge-language-models) | Exploration, exploitation and idea generation |

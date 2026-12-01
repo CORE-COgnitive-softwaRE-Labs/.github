@@ -6,8 +6,7 @@ Use GitHub repository topics as public research categories. Teams are for access
 
 | Research area | Topic | When to use |
 | --- | --- | --- |
-| Tabular learning | [`tabular-learning`](https://github.com/search?type=repositories&q=org%3ACORE-COgnitive-softwaRE-Labs%20is%3Apublic%20topic%3Atabular-learning) | Learning from tabular or structured data; include this on all tabular foundation model projects. |
-| Tabular foundation models | [`tabular-foundation-models`](https://github.com/search?type=repositories&q=org%3ACORE-COgnitive-softwaRE-Labs%20is%3Apublic%20topic%3Atabular-foundation-models) | Pretrained foundation models for tabular data, including their evaluation and tooling; also use tabular-learning. |
+| Tabular learning | [`tabular-learning`](https://github.com/search?type=repositories&q=org%3ACORE-COgnitive-softwaRE-Labs%20is%3Apublic%20topic%3Atabular-learning) | All research on tabular data, including classical tabular ML, deep learning, tabular foundation models, benchmarks and related tooling. |
 | Perception and segmentation | [`computer-vision`](https://github.com/search?type=repositories&q=org%3ACORE-COgnitive-softwaRE-Labs%20is%3Apublic%20topic%3Acomputer-vision) | Visual perception, imaging and segmentation. |
 | Cognitive robotics | [`cognitive-robotics`](https://github.com/search?type=repositories&q=org%3ACORE-COgnitive-softwaRE-Labs%20is%3Apublic%20topic%3Acognitive-robotics) | Learning, reasoning and action in robotic systems. |
 | Large language models | [`large-language-models`](https://github.com/search?type=repositories&q=org%3ACORE-COgnitive-softwaRE-Labs%20is%3Apublic%20topic%3Alarge-language-models) | Language model methods, applications and evaluation. |
@@ -17,7 +16,7 @@ Use GitHub repository topics as public research categories. Teams are for access
 ## Classification policy
 
 - For each actual research repository, select at least one applicable canonical research topic based on its scientific scope. Cross-disciplinary projects may have several.
-- Apply both `tabular-learning` and `tabular-foundation-models` to tabular foundation model projects so the broader tabular search includes them.
+- Use `tabular-learning` as the sole canonical research-area topic for all tabular projects, including tabular foundation models. Do not introduce a separate foundation-model research category.
 - General infrastructure, community repositories and the research template itself are exempt from research-area classification; never assign an unrelated area just to satisfy the policy.
 - Retain relevant existing topics (e.g. `pytorch`, `benchmark`, `in-context-learning`); use the exact canonical spelling for research areas. Propose taxonomy changes in this repository rather than silently creating near-duplicates.
 - Use only non-sensitive topics, even on private repositories. Do not expose confidential project or dataset names through metadata.
@@ -33,7 +32,7 @@ Topics are GitHub repository metadata, not files inherited automatically by crea
 
 ```bash
 gh repo view OWNER/REPO --json nameWithOwner,repositoryTopics,visibility
-gh repo edit OWNER/REPO --add-topic tabular-learning,tabular-foundation-models
+gh repo edit OWNER/REPO --add-topic tabular-learning
 gh repo view OWNER/REPO --json repositoryTopics
 ```
 
